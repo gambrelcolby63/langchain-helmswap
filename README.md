@@ -2,9 +2,7 @@
 
 LangChain tools for [HelmSwap](https://helmswap.com/developers). They quote a swap and return an **unsigned** transaction. The agent's own wallet signs and sends it. The tools never hold, store, or accept private keys, and the HelmSwap API never signs or broadcasts.
 
-Do not publish this package until helmswap.com is back up and Colby has approved a PyPI publish.
-
-## Install (after publish)
+## Install
 
 ```bash
 pip install langchain-helmswap

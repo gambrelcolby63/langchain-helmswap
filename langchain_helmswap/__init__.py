@@ -3,4 +3,4 @@
 from .tools import HelmswapBuildTool, HelmswapQuoteTool, build_swap, quote_swap
 
 __all__ = ["HelmswapQuoteTool", "HelmswapBuildTool", "quote_swap", "build_swap"]
-__version__ = "0.1.0"
+__version__ = "0.1.1"

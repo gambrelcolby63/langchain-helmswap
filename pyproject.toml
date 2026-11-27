@@ -1,6 +1,6 @@
 [project]
 name = "langchain-helmswap"
-version = "0.1.0"
+version = "0.1.1"
 description = "LangChain tools for HelmSwap: quote and build unsigned swap transactions. The agent's wallet signs and sends. Never holds keys."
 readme = "README.md"
 requires-python = ">=3.10"

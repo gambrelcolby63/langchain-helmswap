@@ -1,12 +1,12 @@
 [project]
 name = "langchain-helmswap"
-version = "0.1.1"
-description = "LangChain tools for HelmSwap: quote and build unsigned swap transactions. The agent's wallet signs and sends. Never holds keys."
+version = "0.2.0"
+description = "LangChain tools for HelmSwap: live trending tokens, the 0-100 Helm Score, quotes and unsigned swap transactions. The agent's wallet signs and sends. Never holds keys."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "Summit Private Credit LLC" }]
-keywords = ["helmswap", "langchain", "swap", "non-custodial"]
+keywords = ["helmswap", "langchain", "swap", "non-custodial", "trending-tokens", "token-discovery", "helm-score"]
 dependencies = ["langchain-core>=0.3"]
 
 [project.optional-dependencies]
